@@ -230,3 +230,5 @@ Caveats that matter: open interest is yesterday's, the dealer sign convention is
 
 ## 2026-12-08
 
+## 2026-12-09
+
